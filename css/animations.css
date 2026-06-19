@@ -1,0 +1,105 @@
+@keyframes revealUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes blinkCaret {
+  0%, 45% {
+    opacity: 1;
+  }
+  46%, 100% {
+    opacity: 0;
+  }
+}
+
+@keyframes floatOrb {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0);
+  }
+}
+
+@keyframes softPulse {
+  0%, 100% {
+    box-shadow: 0 0 18px rgba(0, 217, 255, 0.22);
+  }
+  50% {
+    box-shadow: 0 0 32px rgba(0, 217, 255, 0.42);
+  }
+}
+
+@keyframes fillBar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0) scale(0.98);
+}
+
+.reveal.is-visible {
+  animation: revealUp 620ms cubic-bezier(0.2, 0.85, 0.2, 1) forwards;
+}
+
+.typing-line::after {
+  animation: blinkCaret 1s steps(2, start) infinite;
+}
+
+.tech-orb {
+  animation: floatOrb 5.5s ease-in-out infinite;
+}
+
+.orb-css {
+  animation-delay: -1.5s;
+}
+
+.orb-js {
+  animation-delay: -2.4s;
+}
+
+.orb-ui {
+  animation-delay: -3.1s;
+}
+
+.brand-mark,
+.avatar-ring,
+.back-to-top.visible {
+  animation: softPulse 3.6s ease-in-out infinite;
+}
+
+.progress-fill {
+  transform-origin: left center;
+}
+
+.is-visible .progress-fill {
+  animation: fillBar 900ms cubic-bezier(0.2, 0.85, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

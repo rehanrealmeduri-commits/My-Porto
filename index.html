@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pribadi Raihan Baddillah, mahasiswa semester 2 yang sedang mempelajari web development, UI/UX, dan teknologi informasi.">
+  <meta name="theme-color" content="#0B1220">
+  <meta property="og:title" content="Raihan Baddillah - Portfolio">
+  <meta property="og:description" content="Portfolio pribadi Raihan Baddillah, mahasiswa semester 2 yang sedang mempelajari web development, UI/UX, dan teknologi informasi.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/avatar-futuristic.svg">
+  <title>Raihan Baddillah - Portfolio</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <a class="skip-link" href="#home" data-i18n="accessibility.skip">Lewati ke konten utama</a>
+
+  <div class="site-controls" aria-label="Website controls">
+    <button class="control-button" id="languageToggle" type="button" aria-label="Ganti bahasa">IND</button>
+    <button class="control-button icon-button" id="themeToggle" type="button" aria-label="Ganti tema">
+      <span class="theme-icon" aria-hidden="true">☾</span>
+    </button>
+  </div>
+
+  <nav class="sidebar" aria-label="Navigasi utama">
+    <a class="brand-mark" href="#home" aria-label="Raihan Baddillah">
+      <span>RB</span>
+    </a>
+    <div class="nav-list">
+      <a class="nav-link active" href="#home" data-section="home" data-nav-key="home" aria-label="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.3 12 5l8 6.3v7.2a1.5 1.5 0 0 1-1.5 1.5H15v-5.4H9V20H5.5A1.5 1.5 0 0 1 4 18.5v-7.2Z"/></svg>
+      </a>
+      <a class="nav-link" href="#about" data-section="about" data-nav-key="about" aria-label="About">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.1a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0H5Z"/></svg>
+      </a>
+      <a class="nav-link" href="#education" data-section="education" data-nav-key="education" aria-label="Education">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 9 4.5-9 4.5-9-4.5L12 4Zm-5.5 7.1V16c0 1.7 2.5 3.5 5.5 3.5s5.5-1.8 5.5-3.5v-4.9L12 14 6.5 11.1Z"/></svg>
+      </a>
+      <a class="nav-link" href="#skills" data-section="skills" data-nav-key="skills" aria-label="Skills">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 8.8 4.8 12l3.4 3.2-1.5 1.6L1.8 12l4.9-4.8 1.5 1.6Zm7.6 0 1.5-1.6 4.9 4.8-4.9 4.8-1.5-1.6 3.4-3.2-3.4-3.2ZM13.8 5l-2.2 14H9.5L11.7 5h2.1Z"/></svg>
+      </a>
+      <a class="nav-link" href="#projects" data-section="projects" data-nav-key="projects" aria-label="Projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H10l2 2h5.5A2.5 2.5 0 0 1 20 8.5v8A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-10Z"/></svg>
+      </a>
+      <a class="nav-link" href="#journey" data-section="journey" data-nav-key="journey" aria-label="Learning Journey">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6.5a3 3 0 0 1 6 0c0 2.4-3 4.5-3 4.5S6 8.9 6 6.5Zm9 8a3 3 0 0 1 6 0c0 2.4-3 4.5-3 4.5s-3-2.1-3-4.5ZM5.2 17.8c4.8.6 8.8-4.2 13.6-3.6l-.4 2c-3.9-.4-7.8 4.4-13.4 3.6l.2-2ZM8 6.5a1 1 0 1 0 2 0 1 1 0 0 0-2 0Zm9 8a1 1 0 1 0 2 0 1 1 0 0 0-2 0Z"/></svg>
+      </a>
+      <a class="nav-link" href="#experience" data-section="experience" data-nav-key="experience" aria-label="Experience">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h6l1 2h3a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3l1-2Zm1.2 2h3.6l-.4-.8h-2.8l-.4.8ZM5 11v6h14v-6h-5v2h-4v-2H5Z"/></svg>
+      </a>
+      <a class="nav-link" href="#certificates" data-section="certificates" data-nav-key="certificates" aria-label="Certificates">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v10.5a6 6 0 0 1-12 0V3Zm2 2v8.5a4 4 0 0 0 8 0V5H8Zm3 10.8 1-2 1 2 2.2.3-1.6 1.5.4 2.2-2-1.1-2 1.1.4-2.2-1.6-1.5 2.2-.3Z"/></svg>
+      </a>
+      <a class="nav-link" href="#blog" data-section="blog" data-nav-key="blog" aria-label="Blog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a2 2 0 0 1 2 2v14l-4-2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm2 4v2h8V8H8Zm0 4v2h6v-2H8Z"/></svg>
+      </a>
+      <a class="nav-link" href="#contact" data-section="contact" data-nav-key="contact" aria-label="Contact">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6Zm.9 2 6.6 4.6L18.6 8H5.4Zm13.6 8V9.9l-7 4.8-7-4.8V16h14Z"/></svg>
+      </a>
+    </div>
+  </nav>
+
+  <main class="content-shell" id="main">
+    <section class="panel hero-panel reveal" id="home" aria-labelledby="home-title">
+      <div class="hero-content">
+        <div class="avatar-ring glowable">
+          <img src="assets/images/avatar-futuristic.png" alt="Ilustrasi avatar futuristik Raihan Baddillah" data-i18n-alt="home.avatarAlt">
+        </div>
+        <p class="eyebrow" data-i18n="home.eyebrow">Portfolio Pribadi</p>
+        <h1 id="home-title">
+          <span data-i18n="home.titlePrefix">Halo, saya</span>
+          <span class="accent">Raihan Baddillah</span>
+        </h1>
+        <p class="typing-line" id="typingSubtitle" aria-live="polite"></p>
+        <p class="hero-description" data-i18n="home.description">Saya merupakan mahasiswa semester 2 yang sedang mempelajari pengembangan website, desain antarmuka, dan teknologi informasi. Saat ini saya membangun kemampuan melalui proyek kecil, latihan, dan eksplorasi teknologi baru.</p>
+        <div class="button-row">
+          <a class="primary-button glowable" href="#projects" data-i18n="home.projectsButton">Lihat Proyek</a>
+          <a class="secondary-button glowable" href="#contact" data-i18n="home.contactButton">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="about.eyebrow">Profil Singkat</p>
+        <h2 id="about-title"><span data-i18n="about.titleAccent">Tentang</span> <span data-i18n="about.titleRest">Saya</span></h2>
+        <p data-i18n="about.description">Saya adalah mahasiswa semester 2 yang memiliki ketertarikan pada pengembangan website, desain antarmuka, dan teknologi digital. Saya senang mempelajari hal baru dan mencoba menerapkannya melalui proyek sederhana. Portofolio ini dibuat untuk mencatat proses belajar, proyek, serta perkembangan kemampuan saya selama menjalani perkuliahan.</p>
+      </div>
+      <div class="info-grid" id="aboutFacts" aria-label="Informasi profil"></div>
+      <div class="split-grid about-details" id="aboutDetails"></div>
+    </section>
+
+    <section class="panel reveal" id="education" aria-labelledby="education-title">
+      <div class="section-heading compact">
+        <p class="eyebrow" data-i18n="education.eyebrow">Akademik</p>
+        <h2 id="education-title"><span data-i18n="education.titleAccent">Pendidikan</span></h2>
+        <p data-i18n="education.description">Riwayat pendidikan dibuat jujur dan mudah diperbarui saat data kampus sudah siap ditampilkan.</p>
+      </div>
+      <div class="education-card glowable">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div>
+          <p class="card-kicker" data-i18n="education.degree">S1 Sistem Informasi</p>
+          <h3 data-i18n="education.university">[Nama Universitas]</h3>
+          <p class="muted" data-i18n="education.period">2025-Sekarang - Semester 2</p>
+          <h4 data-i18n="education.coursesTitle">Mata kuliah relevan</h4>
+          <div class="tag-list" id="courseList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel skill-panel reveal" id="skills" aria-labelledby="skills-title">
+      <div class="skill-visual glowable" aria-hidden="true">
+        <img src="assets/images/robot-hand.svg" alt="">
+        <span class="tech-orb orb-html">HTML</span>
+        <span class="tech-orb orb-css">CSS</span>
+        <span class="tech-orb orb-js">JS</span>
+        <span class="tech-orb orb-ui">UX</span>
+      </div>
+      <div class="skill-copy">
+        <div class="section-heading compact">
+          <p class="eyebrow" data-i18n="skills.eyebrow">Kemampuan</p>
+          <h2 id="skills-title"><span data-i18n="skills.titleAccent">Skill</span> <span data-i18n="skills.titleRest">yang Dipelajari</span></h2>
+          <p data-i18n="skills.description">Bagian ini menampilkan kemampuan yang sedang dipelajari. Indikator bar menunjukkan tahap pembelajaran, bukan penilaian profesional.</p>
+        </div>
+        <div class="skill-list" id="skillList"></div>
+        <div class="tool-box">
+          <h3 data-i18n="skills.toolsTitle">Tools yang Digunakan</h3>
+          <div class="tag-list" id="toolList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading center">
+        <p class="eyebrow" data-i18n="projects.eyebrow">Karya Latihan</p>
+        <h2 id="projects-title"><span data-i18n="projects.titleAccent">Proyek</span> <span data-i18n="projects.titleRest">Saya</span></h2>
+        <p data-i18n="projects.description">Kumpulan proyek awal yang dibuat untuk latihan, dokumentasi belajar, dan eksplorasi teknologi web.</p>
+      </div>
+      <div class="filter-row" id="projectFilters" aria-label="Filter proyek"></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="panel reveal" id="journey" aria-labelledby="journey-title">
+      <div class="section-heading compact">
+        <p class="eyebrow" data-i18n="journey.eyebrow">Catatan Proses</p>
+        <h2 id="journey-title"><span data-i18n="journey.titleAccent">Learning</span> <span data-i18n="journey.titleRest">Journey</span></h2>
+        <p data-i18n="journey.description">Timeline ini membantu mencatat perkembangan belajar secara realistis dari bulan ke bulan.</p>
+      </div>
+      <div class="journey-list" id="journeyList"></div>
+    </section>
+
+    <section class="panel reveal" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading compact">
+        <p class="eyebrow" data-i18n="experience.eyebrow">Aktivitas</p>
+        <h2 id="experience-title"><span data-i18n="experience.titleAccent">Pengalaman</span> <span data-i18n="experience.titleRest">dan Organisasi</span></h2>
+        <p data-i18n="experience.description">Tidak ada pengalaman profesional yang dibuat-buat. Area ini disiapkan untuk aktivitas akademik, organisasi, seminar, workshop, dan proyek bersama.</p>
+      </div>
+      <div class="card-grid" id="experienceGrid"></div>
+    </section>
+
+    <section class="panel reveal" id="certificates" aria-labelledby="certificates-title">
+      <div class="section-heading compact">
+        <p class="eyebrow" data-i18n="certificates.eyebrow">Validasi Belajar</p>
+        <h2 id="certificates-title"><span data-i18n="certificates.titleAccent">Certificates</span></h2>
+        <p data-i18n="certificates.description">Bagian ini siap digunakan ketika sertifikat pelatihan atau kursus sudah tersedia.</p>
+      </div>
+      <div class="empty-state glowable" id="certificateState"></div>
+      <button class="secondary-button small-button glowable" id="certificateToggle" type="button" data-i18n="certificates.toggleShow">Lihat struktur kartu</button>
+      <div class="certificate-template" id="certificateTemplate" hidden></div>
+    </section>
+
+    <section class="panel reveal" id="blog" aria-labelledby="blog-title">
+      <div class="section-heading center">
+        <p class="eyebrow" data-i18n="blog.eyebrow">Catatan Belajar</p>
+        <h2 id="blog-title"><span data-i18n="blog.titleAccent">Blog</span></h2>
+        <p data-i18n="blog.description">Artikel pendek untuk merangkum hal yang dipelajari selama membangun dasar pemrograman dan desain antarmuka.</p>
+      </div>
+      <div class="blog-grid" id="blogGrid"></div>
+    </section>
+
+    <section class="panel reveal" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading compact">
+        <p class="eyebrow" data-i18n="contact.eyebrow">Terhubung</p>
+        <h2 id="contact-title"><span data-i18n="contact.titleAccent">Contact</span></h2>
+        <p data-i18n="contact.description">Gunakan data kontak placeholder ini sebagai tempat mengganti email dan akun profesional milik Raihan.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-cards" id="contactCards"></div>
+        <form class="contact-form glowable" id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name" data-i18n="contact.form.name">Nama</label>
+            <input id="name" name="name" type="text" autocomplete="name" data-i18n-placeholder="contact.form.namePlaceholder">
+            <small class="error-message" data-error-for="name"></small>
+          </div>
+          <div class="form-field">
+            <label for="email" data-i18n="contact.form.email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" data-i18n-placeholder="contact.form.emailPlaceholder">
+            <small class="error-message" data-error-for="email"></small>
+          </div>
+          <div class="form-field">
+            <label for="subject" data-i18n="contact.form.subject">Subjek</label>
+            <input id="subject" name="subject" type="text" data-i18n-placeholder="contact.form.subjectPlaceholder">
+            <small class="error-message" data-error-for="subject"></small>
+          </div>
+          <div class="form-field">
+            <label for="message" data-i18n="contact.form.message">Pesan</label>
+            <textarea id="message" name="message" rows="5" data-i18n-placeholder="contact.form.messagePlaceholder"></textarea>
+            <small class="error-message" data-error-for="message"></small>
+          </div>
+          <button class="primary-button glowable" id="submitButton" type="submit" data-i18n="contact.form.submit">Kirim Pesan</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer-panel reveal">
+      <p data-i18n="footer.text">&copy; 2026 Raihan Baddillah. Dibuat sebagai bagian dari perjalanan belajar.</p>
+      <div class="footer-actions">
+        <button class="text-button" type="button" data-copy="email@example.com" data-i18n="footer.copyEmail">Salin Email</button>
+        <a class="text-button" href="#home" data-i18n="footer.backHome">Kembali ke Home</a>
+      </div>
+    </footer>
+  </main>
+
+  <button class="back-to-top glowable" id="backToTop" type="button" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5 5 12l1.5 1.5L11 9v10h2V9l4.5 4.5L19 12l-7-7Z"/></svg>
+  </button>
+
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-card glowable" role="document">
+      <button class="modal-close" type="button" data-modal-close aria-label="Tutup modal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.4 5 5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5Z"/></svg>
+      </button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/language.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/particles.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

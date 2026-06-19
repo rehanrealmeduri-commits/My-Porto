@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Robot hand illustration">
+  <defs>
+    <linearGradient id="arm" x1="145" x2="540" y1="280" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D9FF"/>
+      <stop offset=".45" stop-color="#B8F7FF"/>
+      <stop offset="1" stop-color="#168BFF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="180" x2="460" y1="180" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAFBFF"/>
+      <stop offset=".5" stop-color="#68E8FF"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <radialGradient id="light" cx="48%" cy="54%" r="50%">
+      <stop stop-color="#00D9FF" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#00D9FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="420" fill="none"/>
+  <ellipse cx="310" cy="230" rx="260" ry="150" fill="url(#light)"/>
+  <path d="M268 276 470 180l125 36v82L402 326 260 306l8-30Z" fill="#111A2D" opacity=".92"/>
+  <path d="M272 265 460 188l110 29v38L399 294l-134-14 7-15Z" fill="url(#arm)" opacity=".68"/>
+  <path d="M172 251c36-30 64-52 98-61 31-8 58 7 60 36 1 23-15 40-40 44l-47 8c-25 20-48 30-71 29-20-1-30-15-23-32 4-9 12-17 23-24Z" fill="url(#metal)" stroke="#B8F7FF" stroke-width="4"/>
+  <path d="M244 186c2-33 12-64 31-94 12-18 38-10 36 13-4 36-17 67-40 92l-27-11Z" fill="url(#metal)" stroke="#B8F7FF" stroke-width="4"/>
+  <path d="M203 205c-8-32-7-64 3-96 7-21 35-18 39 4 7 35 4 67-10 96l-32-4Z" fill="url(#metal)" stroke="#B8F7FF" stroke-width="4"/>
+  <path d="M168 228c-18-28-27-58-27-90 0-22 28-28 39-9 17 30 24 60 20 91l-32 8Z" fill="url(#metal)" stroke="#B8F7FF" stroke-width="4"/>
+  <path d="M138 267c-23-14-41-34-53-61-8-18 12-34 28-23 25 18 43 39 53 65l-28 19Z" fill="url(#metal)" stroke="#B8F7FF" stroke-width="4"/>
+  <circle cx="279" cy="226" r="18" fill="#0B1220" stroke="#00D9FF" stroke-width="4" filter="url(#glow)"/>
+  <circle cx="220" cy="252" r="10" fill="#0B1220" stroke="#00D9FF" stroke-width="3"/>
+  <path d="M109 303c62 28 129 28 201 0" fill="none" stroke="#00D9FF" stroke-width="3" stroke-linecap="round" opacity=".72"/>
+  <circle cx="164" cy="100" r="28" fill="#10192B" stroke="#00D9FF" stroke-width="4" filter="url(#glow)"/>
+  <circle cx="246" cy="68" r="24" fill="#10192B" stroke="#168BFF" stroke-width="4" filter="url(#glow)"/>
+  <circle cx="335" cy="94" r="27" fill="#10192B" stroke="#00D9FF" stroke-width="4" filter="url(#glow)"/>
+  <path d="M151 103h26M164 90v26M237 57l19 23M256 57l-19 23M323 96h24M335 84v24" stroke="#B8F7FF" stroke-width="5" stroke-linecap="round"/>
+</svg>

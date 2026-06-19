@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Futuristic avatar">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="35%" r="62%">
+      <stop offset="0" stop-color="#00D9FF" stop-opacity=".72"/>
+      <stop offset=".42" stop-color="#168BFF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </radialGradient>
+    <linearGradient id="helmet" x1="88" x2="232" y1="64" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D9FF"/>
+      <stop offset=".42" stop-color="#168BFF"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="95" x2="224" y1="112" y2="144" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BEAFF"/>
+      <stop offset=".5" stop-color="#168BFF"/>
+      <stop offset="1" stop-color="#10192B"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="320" height="320" rx="160" fill="#0B1220"/>
+  <circle cx="160" cy="156" r="142" fill="url(#halo)"/>
+  <path d="M218 56c34 20 55 56 55 98 0 44-24 83-60 102V84l5-28Z" fill="#00D9FF" opacity=".55" filter="url(#glow)"/>
+  <path d="M102 76c24-26 90-31 124 4-2 75-13 126-48 158-14 13-31 13-46 1-34-29-43-84-30-163Z" fill="#151F33" stroke="url(#helmet)" stroke-width="8"/>
+  <path d="M112 116c42-17 79-14 113 8-5 18-19 31-41 39-34-6-60-17-77-34l5-13Z" fill="url(#visor)" stroke="#00D9FF" stroke-opacity=".65" stroke-width="4"/>
+  <path d="M111 126c34 8 71 11 112 8" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+  <path d="M136 162c21 14 46 18 74 13-7 32-23 55-49 67-21-11-34-38-25-80Z" fill="#0B1220" opacity=".78"/>
+  <path d="M92 94c-24 34-32 77-20 122 9-14 21-26 37-36-7-27-7-56-1-87l-16 1Z" fill="#168BFF" opacity=".35"/>
+  <circle cx="105" cy="109" r="8" fill="#00D9FF" filter="url(#glow)"/>
+  <circle cx="225" cy="130" r="5" fill="#8BEAFF" filter="url(#glow)"/>
+</svg>

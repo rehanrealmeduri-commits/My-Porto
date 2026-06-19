@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Class schedule website screenshot placeholder">
+  <rect width="640" height="400" rx="18" fill="#0B1220"/>
+  <rect x="34" y="32" width="572" height="336" rx="18" fill="#10192B" stroke="rgba(0,217,255,.45)" stroke-width="3"/>
+  <rect x="78" y="76" width="484" height="50" rx="14" fill="#151F33"/>
+  <path d="M108 101h96M230 101h64M322 101h92" stroke="#AAB6CC" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#151F33" stroke="#00D9FF" stroke-opacity=".45">
+    <rect x="82" y="158" width="136" height="72" rx="10"/>
+    <rect x="252" y="158" width="136" height="72" rx="10"/>
+    <rect x="422" y="158" width="136" height="72" rx="10"/>
+    <rect x="82" y="254" width="136" height="72" rx="10"/>
+    <rect x="252" y="254" width="136" height="72" rx="10"/>
+    <rect x="422" y="254" width="136" height="72" rx="10"/>
+  </g>
+  <path d="M108 184h72M108 207h86M278 184h70M278 207h58M448 184h62M448 207h74M108 280h56M108 303h82M278 280h76M278 303h62M448 280h70M448 303h52" stroke="#AAB6CC" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="520" cy="96" r="18" fill="#168BFF"/>
+</svg>

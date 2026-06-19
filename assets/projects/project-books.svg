@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Book catalog website screenshot placeholder">
+  <rect width="640" height="400" rx="18" fill="#0B1220"/>
+  <rect x="34" y="32" width="572" height="336" rx="18" fill="#10192B" stroke="rgba(0,217,255,.45)" stroke-width="3"/>
+  <rect x="82" y="76" width="476" height="42" rx="21" fill="#151F33" stroke="#00D9FF" stroke-opacity=".65"/>
+  <circle cx="112" cy="97" r="9" fill="none" stroke="#00D9FF" stroke-width="4"/>
+  <path d="m119 104 13 13" stroke="#00D9FF" stroke-width="4" stroke-linecap="round"/>
+  <g>
+    <rect x="84" y="154" width="128" height="168" rx="12" fill="#151F33"/>
+    <rect x="256" y="154" width="128" height="168" rx="12" fill="#151F33"/>
+    <rect x="428" y="154" width="128" height="168" rx="12" fill="#151F33"/>
+  </g>
+  <path d="M114 184h68M114 212h56M114 280h64M286 184h68M286 212h50M286 280h64M458 184h68M458 212h56M458 280h64" stroke="#AAB6CC" stroke-width="9" stroke-linecap="round"/>
+  <rect x="112" y="236" width="72" height="22" rx="11" fill="#168BFF"/>
+  <rect x="284" y="236" width="72" height="22" rx="11" fill="#00D9FF"/>
+  <rect x="456" y="236" width="72" height="22" rx="11" fill="#168BFF"/>
+</svg>

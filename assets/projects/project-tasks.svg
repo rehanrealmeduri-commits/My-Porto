@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Student task list screenshot placeholder">
+  <rect width="640" height="400" rx="18" fill="#0B1220"/>
+  <rect x="34" y="32" width="572" height="336" rx="18" fill="#10192B" stroke="rgba(0,217,255,.45)" stroke-width="3"/>
+  <rect x="88" y="78" width="464" height="48" rx="12" fill="#151F33" stroke="#00D9FF" opacity=".95"/>
+  <rect x="100" y="156" width="440" height="46" rx="10" fill="#151F33"/>
+  <rect x="100" y="218" width="440" height="46" rx="10" fill="#151F33"/>
+  <rect x="100" y="280" width="440" height="46" rx="10" fill="#151F33"/>
+  <circle cx="124" cy="179" r="10" fill="#00D9FF"/>
+  <circle cx="124" cy="241" r="10" fill="none" stroke="#00D9FF" stroke-width="3"/>
+  <circle cx="124" cy="303" r="10" fill="none" stroke="#00D9FF" stroke-width="3"/>
+  <path d="M156 179h230M156 241h274M156 303h188" stroke="#AAB6CC" stroke-width="10" stroke-linecap="round"/>
+  <path d="M450 179h48M464 165v28" stroke="#168BFF" stroke-width="10" stroke-linecap="round"/>
+</svg>

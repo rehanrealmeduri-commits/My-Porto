@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" role="img" aria-label="Certificate placeholder">
+  <defs>
+    <linearGradient id="border" x1="40" x2="440" y1="40" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#168BFF"/>
+      <stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="340" rx="18" fill="#10192B"/>
+  <rect x="28" y="28" width="424" height="284" rx="14" fill="#151F33" stroke="url(#border)" stroke-width="4"/>
+  <path d="M82 92h316M118 148h244M148 190h184M178 232h124" stroke="#AAB6CC" stroke-width="12" stroke-linecap="round" opacity=".72"/>
+  <circle cx="392" cy="236" r="34" fill="#0B1220" stroke="#00D9FF" stroke-width="5"/>
+  <path d="m392 216 6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2 6-13Z" fill="#00D9FF"/>
+</svg>
